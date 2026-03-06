@@ -27,7 +27,7 @@ export function LanguageSwitcher({ className = '' }: LanguageSwitcherProps) {
     <button
       type="button"
       onClick={toggleLanguage}
-      className={`rounded px-3 py-1.5 text-sm font-medium transition-colors hover:bg-gray-100 ${className}`}
+      className={`rounded px-1 py-1.5 text-sm font-medium transition-colors hover:bg-gray-100 ${className}`}
       aria-label={ariaLabel}
     >
       {label}

@@ -30,6 +30,17 @@ export interface ActiveGameCardProps {
   currentSessionId?: string;
 }
 
+const Copy = (message: string) => {
+  const clickHandler = async () => {
+    try {
+      await navigator.clipboard.writeText(message)
+      alert('クリップボードに保存しました。')
+    } catch (error) {
+      alert('失敗しました。')
+    }
+  }
+}
+
 /**
  * ActiveGameCard - Presentational component with navigation
  * Provides navigation to answer submission and dashboard
@@ -99,6 +110,9 @@ export function ActiveGameCard({ game, currentSessionId: _currentSessionId }: Ac
         >
           {isClosed ? t('results.viewResults') : t('navigation.dashboard')}
         </Link>
+        <div className="flex-1 rounded-md border border-gray-300 bg-white px-4 py-2 text-center text-sm font-medium text-gray-700 transition-colors hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-offset-2" onSubmit={Copy(/games/${game.id}/answer)}>
+          share
+        </div>
       </div>
     </article>
   );

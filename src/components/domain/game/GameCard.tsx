@@ -64,6 +64,7 @@ export function GameCard({ game, managementView = false, onClick }: GameCardProp
           {managementView && managementGame && (
             <Badge variant={getStatusBadgeVariant(managementGame.status)}>
               {managementGame.status}
+              <div>hello</div>
             </Badge>
           )}
         </div>

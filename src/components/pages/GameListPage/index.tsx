@@ -22,7 +22,7 @@ export function GameListPage({ games }: GameListPageProps) {
   return (
     <div className="min-h-screen bg-gray-50">
       <Header />
-      <div className="container mx-auto max-w-7xl px-4 py-8">
+      <div className="container mx-auto max-w-7xl px-4 !mt-7">
         {/* Page Header */}
         <div className="mb-8 flex items-center justify-between">
           <div>
